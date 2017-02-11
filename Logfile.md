@@ -1,6 +1,10 @@
 # Logfile/Status
 
+### 01/07/16
+* New topics added: constexpr, enum class, make_unique/make_shared
+
 ### 01/06/16
+* Added factory_simple example
 * Adjusted the CMakelists.txt file for the singleton test to write the output to a file and rely on ctest to compare against the approved output.
 * New example 03_virtDestructor.  This example wasn't from APIBook.com, but some of the code was given in Chapter 03.  I just fleshed it out a bit to show what happens when a base class' destructor isn't virtual.
 
